@@ -1,0 +1,21 @@
+TC_LOGIN_001 – Valid Login
+Objective
+Verify user can log in with valid credentials
+
+Preconditions
+User is registered
+Browser is open
+Test Steps
+Open application URL
+Click Login
+Enter valid username
+Enter valid password
+Click Login button
+Expected Result
+User should be logged in successfully
+Dashboard page should be displayed
+Actual Result
+(To be filled during execution)
+
+Status
+Not Executed
